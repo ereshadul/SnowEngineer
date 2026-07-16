@@ -5,6 +5,9 @@ Creates the core CSVs that get bulk-loaded once at Phase 0 (T005-style bootstrap
 import csv
 import random
 from datetime import datetime, timedelta
+from pathlib import Path
+
+DATA_DIR = Path(__file__).resolve().parent / "data"
 
 random.seed(42)
 
@@ -156,7 +159,8 @@ if __name__ == "__main__":
     products = gen_products()
     orders = gen_sales_orders(accounts, products, n=400)
 
-    write_csv("/home/claude/SnowEngineer/data/accounts.csv", accounts)
-    write_csv("/home/claude/SnowEngineer/data/contacts.csv", contacts)
-    write_csv("/home/claude/SnowEngineer/data/products.csv", products)
-    write_csv("/home/claude/SnowEngineer/data/sales_orders_historical.csv", orders)
+    DATA_DIR.mkdir(exist_ok=True)
+    write_csv(DATA_DIR / "accounts.csv", accounts)
+    write_csv(DATA_DIR / "contacts.csv", contacts)
+    write_csv(DATA_DIR / "products.csv", products)
+    write_csv(DATA_DIR / "sales_orders_historical.csv", orders)
