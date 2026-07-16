@@ -1,0 +1,31 @@
+account_id,account_name,industry,region,city,country,annual_revenue_usd,employee_count,account_owner,created_date,is_active
+ACC0001,Meridian Industrial Group,Agriculture,APAC,Sao Paulo,Brazil,416000000,156,Emma Schulz,2024-12-15,FALSE
+ACC0002,Vantix Aerospace Systems,Energy,EMEA,Singapore,Singapore,112000000,5564,Alex Morgan,2023-04-05,FALSE
+ACC0003,Thornfield Agritech,Healthcare,APAC,Denver,USA,311000000,4383,Alex Morgan,2025-01-17,FALSE
+ACC0004,Bluepeak Logistics,Aerospace,LATAM,Dallas,USA,42000000,9094,Omar Khalid,2025-04-29,TRUE
+ACC0005,Northgate Freight Co,Retail,North America,Amsterdam,Netherlands,25000000,10884,Emma Schulz,2025-03-02,TRUE
+ACC0006,Palisade Foods,Retail,North America,Denver,USA,196000000,4604,Priya Nair,2024-10-12,TRUE
+ACC0007,Crestline Construction,Healthcare,APAC,Toronto,Canada,109000000,11030,Omar Khalid,2024-12-19,TRUE
+ACC0008,Marlowe Retail Group,Logistics,EMEA,Amsterdam,Netherlands,85000000,7623,Priya Nair,2023-10-04,TRUE
+ACC0009,Nova Circuit Technologies,Manufacturing,EMEA,Singapore,Singapore,422000000,575,Omar Khalid,2024-02-15,TRUE
+ACC0010,Solenna Energy,Retail,APAC,Denver,USA,110000000,10788,Priya Nair,2024-02-10,FALSE
+ACC0011,Quartzite Materials,Energy,EMEA,Toronto,Canada,128000000,9247,Omar Khalid,2025-02-03,FALSE
+ACC0012,Fenwick Data Systems,Construction,APAC,Amsterdam,Netherlands,114000000,2316,Priya Nair,2023-04-04,TRUE
+ACC0013,Ironhaven Steelworks,Logistics,EMEA,Denver,USA,407000000,11199,Priya Nair,2024-09-02,TRUE
+ACC0014,Coppervale Manufacturing,Construction,LATAM,Sydney,Australia,272000000,4169,Alex Morgan,2024-11-27,TRUE
+ACC0015,Summit Ridge Mining,Energy,APAC,Dallas,USA,59000000,4858,Priya Nair,2023-06-11,FALSE
+ACC0016,Cascadia Robotics,Energy,EMEA,Chicago,USA,261000000,1793,Omar Khalid,2025-05-11,TRUE
+ACC0017,Sablewood Timber Co,Healthcare,EMEA,Toronto,Canada,278000000,8739,Alex Morgan,2024-09-05,TRUE
+ACC0018,Larkspur Medical Devices,Manufacturing,North America,Sao Paulo,Brazil,477000000,5997,Omar Khalid,2023-09-03,TRUE
+ACC0019,Basalt Petrochemicals,Agriculture,North America,Berlin,Germany,45000000,8012,Alex Morgan,2025-02-17,TRUE
+ACC0020,Brightline Telecom,Technology,EMEA,Toronto,Canada,137000000,8695,Priya Nair,2023-08-05,TRUE
+ACC0021,Anchorline Marine,Construction,APAC,Manchester,UK,226000000,8529,Priya Nair,2023-05-04,TRUE
+ACC0022,Ambervale Pharmaceuticals,Aerospace,APAC,Berlin,Germany,12000000,9688,Emma Schulz,2024-08-25,TRUE
+ACC0023,Granite Peak Utilities,Aerospace,North America,Chicago,USA,119000000,1154,Alex Morgan,2025-05-30,TRUE
+ACC0024,Kestrel Automotive,Automotive,EMEA,Denver,USA,144000000,11010,Priya Nair,2023-08-08,TRUE
+ACC0025,Driftwood Textiles,Agriculture,LATAM,Amsterdam,Netherlands,126000000,7799,Priya Nair,2023-07-14,TRUE
+ACC0026,Redwood Farms Cooperative,Construction,APAC,Denver,USA,218000000,6785,Priya Nair,2025-06-03,TRUE
+ACC0027,Talos Defense Systems,Manufacturing,LATAM,Denver,USA,374000000,5609,Alex Morgan,2023-09-12,TRUE
+ACC0028,Windmere Insurance Group,Automotive,LATAM,Berlin,Germany,73000000,6962,Emma Schulz,2023-10-13,FALSE
+ACC0029,Highfield Aviation,Aerospace,LATAM,Berlin,Germany,415000000,9066,Alex Morgan,2023-02-21,TRUE
+ACC0030,Orbital Components Inc,Retail,EMEA,Denver,USA,210000000,8006,Priya Nair,2023-08-07,FALSE

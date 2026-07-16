@@ -1,0 +1,56 @@
+{
+  "linkedServices": [
+    {
+      "name": "LS_AzureBlobStorage",
+      "properties": {
+        "type": "AzureBlobStorage",
+        "typeProperties": {
+          "connectionString": "@Microsoft.KeyVault(SecretUri=https://<your-keyvault>.vault.azure.net/secrets/blob-conn-string/)"
+        }
+      }
+    },
+    {
+      "name": "LS_Snowflake",
+      "properties": {
+        "type": "Snowflake",
+        "typeProperties": {
+          "connectionString": "jdbc:snowflake://<account>.snowflakecomputing.com/?db=SNOWENGINEER&warehouse=LOAD_WH&role=LOADER_ROLE",
+          "password": {
+            "type": "AzureKeyVaultSecret",
+            "store": { "referenceName": "LS_KeyVault", "type": "LinkedServiceReference" },
+            "secretName": "snowflake-loader-password"
+          }
+        }
+      }
+    }
+  ],
+  "datasets": [
+    {
+      "name": "DS_Blob_SalesExtract",
+      "properties": {
+        "type": "DelimitedText",
+        "linkedServiceName": { "referenceName": "LS_AzureBlobStorage", "type": "LinkedServiceReference" },
+        "typeProperties": {
+          "location": {
+            "type": "AzureBlobStorageLocation",
+            "container": "landing",
+            "fileName": "daily_sales_extract.csv"
+          },
+          "columnDelimiter": ",",
+          "firstRowAsHeader": true
+        }
+      }
+    },
+    {
+      "name": "DS_Snowflake_Staging",
+      "properties": {
+        "type": "SnowflakeTable",
+        "linkedServiceName": { "referenceName": "LS_Snowflake", "type": "LinkedServiceReference" },
+        "typeProperties": {
+          "schema": "STAGING",
+          "table": "SALES_ORDERS_STAGING"
+        }
+      }
+    }
+  ]
+}

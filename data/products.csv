@@ -1,0 +1,21 @@
+product_id,product_name,category,unit_price_usd,unit_of_measure,is_discontinued
+PRD0001,Precision Bearing Set,Industrial Components,240.0,meter,FALSE
+PRD0002,Hydraulic Actuator,Industrial Components,1850.0,kg,FALSE
+PRD0003,Titanium Fastener Kit,Aerospace Parts,620.0,kg,FALSE
+PRD0004,Avionics Sensor Module,Aerospace Parts,4200.0,each,FALSE
+PRD0005,Freight Pallet Tracker,Logistics Tech,89.0,pallet,FALSE
+PRD0006,Cold Chain Monitor,Logistics Tech,145.0,pallet,FALSE
+PRD0007,Solar Inverter 5kW,Energy Systems,980.0,kg,FALSE
+PRD0008,Grid Battery Module,Energy Systems,3100.0,kg,FALSE
+PRD0009,Industrial PLC Controller,Automation,1275.0,meter,FALSE
+PRD0010,Robotic Arm Gripper,Automation,2650.0,meter,FALSE
+PRD0011,Steel Coil 4mm,Raw Materials,410.0,meter,FALSE
+PRD0012,Aluminum Sheet 2mm,Raw Materials,260.0,box,FALSE
+PRD0013,Medical Grade Tubing,Healthcare Supplies,34.0,kg,FALSE
+PRD0014,Diagnostic Sensor Kit,Healthcare Supplies,560.0,box,FALSE
+PRD0015,Warehouse RFID Scanner,Logistics Tech,310.0,pallet,FALSE
+PRD0016,CNC Cutting Tool Set,Industrial Components,890.0,kg,FALSE
+PRD0017,Turbine Blade Coating,Aerospace Parts,5400.0,kg,FALSE
+PRD0018,Fleet Telematics Unit,Logistics Tech,215.0,each,FALSE
+PRD0019,Power Distribution Unit,Energy Systems,1490.0,kg,FALSE
+PRD0020,Conveyor Belt Motor,Automation,730.0,pallet,FALSE

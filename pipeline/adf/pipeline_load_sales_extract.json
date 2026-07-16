@@ -1,0 +1,60 @@
+{
+  "name": "PL_Load_SalesExtract_Blob_To_Snowflake",
+  "properties": {
+    "description": "Fires on blob overwrite in landing/daily_sales_extract.csv. Copies raw file into a Snowflake STAGING table, then calls a stored procedure to MERGE it into the target table idempotently.",
+    "activities": [
+      {
+        "name": "Copy_Blob_To_Snowflake_Staging",
+        "type": "Copy",
+        "typeProperties": {
+          "source": {
+            "type": "DelimitedTextSource",
+            "storeSettings": {
+              "type": "AzureBlobStorageReadSettings",
+              "recursive": false
+            },
+            "formatSettings": {
+              "type": "DelimitedTextReadSetting"
+            }
+          },
+          "sink": {
+            "type": "SnowflakeSink",
+            "preCopyScript": "TRUNCATE TABLE STAGING.SALES_ORDERS_STAGING",
+            "importSettings": {
+              "type": "SnowflakeImportCopyCommand"
+            }
+          },
+          "enableStaging": false
+        },
+        "inputs": [
+          { "referenceName": "DS_Blob_SalesExtract", "type": "DatasetReference" }
+        ],
+        "outputs": [
+          { "referenceName": "DS_Snowflake_Staging", "type": "DatasetReference" }
+        ]
+      },
+      {
+        "name": "Merge_Staging_Into_Target",
+        "type": "SnowflakeExecuteQuery",
+        "dependsOn": [
+          { "activity": "Copy_Blob_To_Snowflake_Staging", "dependencyConditions": ["Succeeded"] }
+        ],
+        "typeProperties": {
+          "query": "CALL RAW.SP_MERGE_SALES_ORDERS_FROM_STAGING();"
+        },
+        "linkedServiceName": { "referenceName": "LS_Snowflake", "type": "LinkedServiceReference" }
+      },
+      {
+        "name": "Log_Pipeline_Run",
+        "type": "SnowflakeExecuteQuery",
+        "dependsOn": [
+          { "activity": "Merge_Staging_Into_Target", "dependencyConditions": ["Succeeded", "Failed"] }
+        ],
+        "typeProperties": {
+          "query": "INSERT INTO OPS.PIPELINE_RUN_LOG (pipeline_name, run_status, run_ts) SELECT 'PL_Load_SalesExtract_Blob_To_Snowflake', '@{activity('Merge_Staging_Into_Target').Status}', CURRENT_TIMESTAMP();"
+        },
+        "linkedServiceName": { "referenceName": "LS_Snowflake", "type": "LinkedServiceReference" }
+      }
+    ]
+  }
+}

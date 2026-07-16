@@ -1,0 +1,24 @@
+{
+  "name": "TR_OnSalesExtractDrop",
+  "properties": {
+    "type": "BlobEventsTrigger",
+    "typeProperties": {
+      "blobPathBeginsWith": "/landing/blobs/daily_sales_extract",
+      "blobPathEndsWith": ".csv",
+      "ignoreEmptyBlobs": true,
+      "events": [
+        "Microsoft.Storage.BlobCreated"
+      ],
+      "scope": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/<RESOURCE_GROUP>/providers/Microsoft.Storage/storageAccounts/<STORAGE_ACCOUNT_NAME>"
+    },
+    "pipelines": [
+      {
+        "pipelineReference": { "referenceName": "PL_Load_SalesExtract_Blob_To_Snowflake", "type": "PipelineReference" },
+        "parameters": {
+          "fileName": "@triggerBody().fileName",
+          "folderPath": "@triggerBody().folderPath"
+        }
+      }
+    ]
+  }
+}

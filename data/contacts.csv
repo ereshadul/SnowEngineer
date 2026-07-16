@@ -1,0 +1,56 @@
+contact_id,account_id,first_name,last_name,title,email,phone,is_primary
+CON00001,ACC0001,Sofia,Bianchi,Procurement Manager,sofia.bianchi@meridian.com,+1-599-471-8454,TRUE
+CON00002,ACC0002,Nadia,Reyes,IT Director,nadia.reyes@vantix.com,+1-769-877-8973,TRUE
+CON00003,ACC0002,Liam,Petrov,Plant Director,liam.petrov@vantix.com,+1-422-259-9883,FALSE
+CON00004,ACC0003,Kenji,Whitfield,Procurement Manager,kenji.whitfield@thornfield.com,+1-798-688-9238,TRUE
+CON00005,ACC0004,Sofia,Whitfield,CFO,sofia.whitfield@bluepeak.com,+1-282-390-2122,TRUE
+CON00006,ACC0004,Wei,Fontaine,Buyer,wei.fontaine@bluepeak.com,+1-440-613-2964,FALSE
+CON00007,ACC0004,Aisha,Haddad,CFO,aisha.haddad@bluepeak.com,+1-240-834-2343,FALSE
+CON00008,ACC0005,Kenji,Okafor,VP Operations,kenji.okafor@northgate.com,+1-885-933-6147,TRUE
+CON00009,ACC0005,Aisha,Okafor,Supply Chain Lead,aisha.okafor@northgate.com,+1-334-887-5915,FALSE
+CON00010,ACC0006,Kenji,Nakamura,Procurement Manager,kenji.nakamura@palisade.com,+1-669-836-2638,TRUE
+CON00011,ACC0006,Wei,Mercer,VP Operations,wei.mercer@palisade.com,+1-718-471-3170,FALSE
+CON00012,ACC0007,Wei,Petrov,Plant Director,wei.petrov@crestline.com,+1-491-361-8179,TRUE
+CON00013,ACC0007,Elena,Haddad,Buyer,elena.haddad@crestline.com,+1-869-741-1128,FALSE
+CON00014,ACC0008,Elena,Fontaine,Procurement Manager,elena.fontaine@marlowe.com,+1-337-470-2891,TRUE
+CON00015,ACC0008,Fatima,Reyes,CFO,fatima.reyes@marlowe.com,+1-359-478-5616,FALSE
+CON00016,ACC0008,Noah,Reyes,Plant Director,noah.reyes@marlowe.com,+1-408-903-5325,FALSE
+CON00017,ACC0009,Priya,Okafor,Buyer,priya.okafor@nova.com,+1-252-294-7939,TRUE
+CON00018,ACC0009,Lucas,Whitfield,Procurement Manager,lucas.whitfield@nova.com,+1-541-989-3143,FALSE
+CON00019,ACC0009,Lucas,Alvarez,IT Director,lucas.alvarez@nova.com,+1-652-764-8007,FALSE
+CON00020,ACC0010,James,Nakamura,Procurement Manager,james.nakamura@solenna.com,+1-907-352-9938,TRUE
+CON00021,ACC0010,Maria,Lindqvist,CFO,maria.lindqvist@solenna.com,+1-765-351-8041,FALSE
+CON00022,ACC0010,Liam,Whitfield,Plant Director,liam.whitfield@solenna.com,+1-573-240-6862,FALSE
+CON00023,ACC0011,Aisha,Fontaine,Procurement Manager,aisha.fontaine@quartzite.com,+1-562-998-7658,TRUE
+CON00024,ACC0012,Liam,Petrov,Buyer,liam.petrov@fenwick.com,+1-366-381-7755,TRUE
+CON00025,ACC0012,James,Alvarez,IT Director,james.alvarez@fenwick.com,+1-540-621-5065,FALSE
+CON00026,ACC0012,Lucas,Alvarez,Buyer,lucas.alvarez@fenwick.com,+1-918-310-7267,FALSE
+CON00027,ACC0013,Priya,Petrov,VP Operations,priya.petrov@ironhaven.com,+1-671-558-6000,TRUE
+CON00028,ACC0014,Aisha,Whitfield,IT Director,aisha.whitfield@coppervale.com,+1-397-608-6378,TRUE
+CON00029,ACC0015,Wei,Okafor,Plant Director,wei.okafor@summit.com,+1-856-721-7548,TRUE
+CON00030,ACC0015,Kenji,Whitfield,Procurement Manager,kenji.whitfield@summit.com,+1-467-382-5349,FALSE
+CON00031,ACC0016,Fatima,Haddad,Supply Chain Lead,fatima.haddad@cascadia.com,+1-553-946-6139,TRUE
+CON00032,ACC0017,Fatima,Bianchi,CFO,fatima.bianchi@sablewood.com,+1-394-460-1727,TRUE
+CON00033,ACC0017,Nadia,Whitfield,CFO,nadia.whitfield@sablewood.com,+1-751-903-4228,FALSE
+CON00034,ACC0018,Nadia,Nakamura,IT Director,nadia.nakamura@larkspur.com,+1-538-838-6143,TRUE
+CON00035,ACC0018,Fatima,Reyes,Plant Director,fatima.reyes@larkspur.com,+1-719-516-7691,FALSE
+CON00036,ACC0019,Diego,Reyes,Plant Director,diego.reyes@basalt.com,+1-767-330-4143,TRUE
+CON00037,ACC0019,Nadia,Fontaine,Supply Chain Lead,nadia.fontaine@basalt.com,+1-893-966-3851,FALSE
+CON00038,ACC0020,Elena,Bianchi,CFO,elena.bianchi@brightline.com,+1-200-511-5700,TRUE
+CON00039,ACC0020,Noah,Bianchi,Buyer,noah.bianchi@brightline.com,+1-793-821-6279,FALSE
+CON00040,ACC0020,Ivan,Kowalski,Supply Chain Lead,ivan.kowalski@brightline.com,+1-891-418-9375,FALSE
+CON00041,ACC0021,Sofia,Fontaine,Procurement Manager,sofia.fontaine@anchorline.com,+1-490-727-6491,TRUE
+CON00042,ACC0021,Wei,Petrov,IT Director,wei.petrov@anchorline.com,+1-517-430-4262,FALSE
+CON00043,ACC0022,James,Whitfield,VP Operations,james.whitfield@ambervale.com,+1-686-825-2193,TRUE
+CON00044,ACC0023,Nadia,Fontaine,CFO,nadia.fontaine@granite.com,+1-399-935-7291,TRUE
+CON00045,ACC0023,Priya,Bianchi,VP Operations,priya.bianchi@granite.com,+1-351-871-1090,FALSE
+CON00046,ACC0024,Nadia,Petrov,VP Operations,nadia.petrov@kestrel.com,+1-912-730-8611,TRUE
+CON00047,ACC0025,Aisha,Nakamura,Supply Chain Lead,aisha.nakamura@driftwood.com,+1-336-675-9702,TRUE
+CON00048,ACC0026,Kenji,Kowalski,CFO,kenji.kowalski@redwood.com,+1-936-716-7991,TRUE
+CON00049,ACC0026,Ivan,Alvarez,IT Director,ivan.alvarez@redwood.com,+1-686-660-5246,FALSE
+CON00050,ACC0026,Aisha,Fontaine,Plant Director,aisha.fontaine@redwood.com,+1-984-996-9540,FALSE
+CON00051,ACC0027,Aisha,Okafor,Supply Chain Lead,aisha.okafor@talos.com,+1-279-930-5681,TRUE
+CON00052,ACC0027,Aisha,Okafor,Plant Director,aisha.okafor@talos.com,+1-527-753-2320,FALSE
+CON00053,ACC0028,Liam,Petrov,Supply Chain Lead,liam.petrov@windmere.com,+1-910-356-4505,TRUE
+CON00054,ACC0029,Nadia,Bianchi,Plant Director,nadia.bianchi@highfield.com,+1-755-677-7812,TRUE
+CON00055,ACC0030,Noah,Bianchi,Supply Chain Lead,noah.bianchi@orbital.com,+1-988-798-1320,TRUE
