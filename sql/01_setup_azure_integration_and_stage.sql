@@ -8,6 +8,35 @@ CREATE SCHEMA IF NOT EXISTS SNOWENGINEER.RAW;
 CREATE SCHEMA IF NOT EXISTS SNOWENGINEER.STAGING;
 CREATE SCHEMA IF NOT EXISTS SNOWENGINEER.OPS;
 
+-- =====================================================================
+-- Warehouse + role for ADF's Snowflake connection (referenced by
+-- pipeline/adf/linked_services_and_datasets.json as warehouse=LOAD_WH,
+-- role=LOADER_ROLE -- neither exists until this block runs).
+-- =====================================================================
+CREATE WAREHOUSE IF NOT EXISTS LOAD_WH
+  WAREHOUSE_SIZE = 'XSMALL'
+  AUTO_SUSPEND = 60
+  AUTO_RESUME = TRUE;
+
+CREATE ROLE IF NOT EXISTS LOADER_ROLE;
+GRANT USAGE ON WAREHOUSE LOAD_WH TO ROLE LOADER_ROLE;
+GRANT USAGE ON DATABASE SNOWENGINEER TO ROLE LOADER_ROLE;
+GRANT USAGE ON SCHEMA SNOWENGINEER.STAGING TO ROLE LOADER_ROLE;
+GRANT USAGE ON SCHEMA SNOWENGINEER.RAW TO ROLE LOADER_ROLE;
+GRANT SELECT, INSERT, TRUNCATE ON TABLE SNOWENGINEER.STAGING.SALES_ORDERS_STAGING TO ROLE LOADER_ROLE;
+
+-- Service user ADF authenticates as (password comes from the Key Vault
+-- secret "snowflake-loader-password" referenced in LS_Snowflake -- set
+-- the same value here after creating it in Key Vault).
+CREATE USER IF NOT EXISTS ADF_LOADER_SVC
+  PASSWORD = '<set-to-match-keyvault-secret-snowflake-loader-password>'
+  DEFAULT_ROLE = LOADER_ROLE
+  DEFAULT_WAREHOUSE = LOAD_WH
+  MUST_CHANGE_PASSWORD = FALSE;
+GRANT ROLE LOADER_ROLE TO USER ADF_LOADER_SVC;
+-- Note: LOADER_ROLE also needs USAGE on the merge procedure -- granted at
+-- the end of 03_merge_procedure.sql, once the procedure exists.
+
 -- Storage integration: lets Snowflake assume an identity against your
 -- Azure Blob container without embedding SAS tokens in the stage DDL.
 CREATE STORAGE INTEGRATION IF NOT EXISTS SNOWENGINEER_AZURE_INT

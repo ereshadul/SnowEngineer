@@ -1,6 +1,15 @@
 {
   "linkedServices": [
     {
+      "name": "LS_KeyVault",
+      "properties": {
+        "type": "AzureKeyVault",
+        "typeProperties": {
+          "baseUrl": "https://<your-keyvault>.vault.azure.net/"
+        }
+      }
+    },
+    {
       "name": "LS_AzureBlobStorage",
       "properties": {
         "type": "AzureBlobStorage",

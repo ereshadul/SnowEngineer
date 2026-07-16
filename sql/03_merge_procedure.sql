@@ -45,3 +45,7 @@ EXCEPTION
     RAISE;
 END;
 $$;
+
+-- LOADER_ROLE (created in 01_setup_azure_integration_and_stage.sql) needs
+-- this to CALL the procedure from the ADF pipeline.
+GRANT USAGE ON PROCEDURE RAW.SP_MERGE_SALES_ORDERS_FROM_STAGING() TO ROLE LOADER_ROLE;
