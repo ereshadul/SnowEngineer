@@ -23,7 +23,7 @@
       "properties": {
         "type": "Snowflake",
         "typeProperties": {
-          "connectionString": "jdbc:snowflake://<account>.snowflakecomputing.com/?db=SNOWENGINEER&warehouse=LOAD_WH&role=LOADER_ROLE",
+          "connectionString": "jdbc:snowflake://FFRNTMU-ZU40823.snowflakecomputing.com/?db=SNOWENGINEER&warehouse=LOAD_WH&role=LOADER_ROLE",
           "password": {
             "type": "AzureKeyVaultSecret",
             "store": { "referenceName": "LS_KeyVault", "type": "LinkedServiceReference" },

@@ -9,7 +9,7 @@
       "events": [
         "Microsoft.Storage.BlobCreated"
       ],
-      "scope": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/<RESOURCE_GROUP>/providers/Microsoft.Storage/storageAccounts/<STORAGE_ACCOUNT_NAME>"
+      "scope": "/subscriptions/af0668ee-d4c2-4b6e-9c3b-651175eee43d/resourceGroups/rg-snowengineer-dev/providers/Microsoft.Storage/storageAccounts/stsnowengdev"
     },
     "pipelines": [
       {

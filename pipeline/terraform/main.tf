@@ -23,7 +23,7 @@ resource "azurerm_storage_account" "landing" {
   account_tier             = "Standard"
   account_replication_type = "LRS"
   # Required for Event Grid BlobCreated events to be usable by ADF triggers
-  is_hns_enabled = false
+  is_hns_enabled = true
 }
 
 resource "azurerm_storage_container" "landing" {
