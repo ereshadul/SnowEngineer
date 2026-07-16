@@ -23,7 +23,8 @@ GRANT USAGE ON WAREHOUSE LOAD_WH TO ROLE LOADER_ROLE;
 GRANT USAGE ON DATABASE SNOWENGINEER TO ROLE LOADER_ROLE;
 GRANT USAGE ON SCHEMA SNOWENGINEER.STAGING TO ROLE LOADER_ROLE;
 GRANT USAGE ON SCHEMA SNOWENGINEER.RAW TO ROLE LOADER_ROLE;
-GRANT SELECT, INSERT, TRUNCATE ON TABLE SNOWENGINEER.STAGING.SALES_ORDERS_STAGING TO ROLE LOADER_ROLE;
+-- Note: LOADER_ROLE also needs privileges on STAGING.SALES_ORDERS_STAGING --
+-- granted at the end of 02_tables.sql, once that table exists.
 
 -- Service user ADF authenticates as (password comes from the Key Vault
 -- secret "snowflake-loader-password" referenced in LS_Snowflake -- set
@@ -43,7 +44,7 @@ CREATE STORAGE INTEGRATION IF NOT EXISTS SNOWENGINEER_AZURE_INT
   TYPE = EXTERNAL_STAGE
   STORAGE_PROVIDER = 'AZURE'
   ENABLED = TRUE
-  AZURE_TENANT_ID = '<your-azure-tenant-id>'
+  AZURE_TENANT_ID = '66a09f8b-6539-423c-9566-3cb7ab6f5696'
   STORAGE_ALLOWED_LOCATIONS = ('azure://stsnowengdev.blob.core.windows.net/landing/');
 
 -- After creating the integration, run:

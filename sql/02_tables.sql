@@ -16,6 +16,10 @@ CREATE TABLE IF NOT EXISTS STAGING.SALES_ORDERS_STAGING (
   _loaded_at          TIMESTAMP_NTZ DEFAULT CURRENT_TIMESTAMP()
 );
 
+-- LOADER_ROLE (created in 01_setup_azure_integration_and_stage.sql) needs
+-- this to truncate + load staging from the ADF pipeline.
+GRANT SELECT, INSERT, TRUNCATE ON TABLE STAGING.SALES_ORDERS_STAGING TO ROLE LOADER_ROLE;
+
 -- Durable target table: the merge procedure upserts into this.
 CREATE TABLE IF NOT EXISTS RAW.SALES_ORDERS (
   order_id            VARCHAR PRIMARY KEY,
